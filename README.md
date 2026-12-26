@@ -78,7 +78,7 @@ public/                # Favicon, share image and Cloudflare _headers
 
 ## Getting started
 
-You'll need Node 22.12 or newer.
+You'll need Node 22.23.4 or newer (Node 24 is used for deployment).
 
 ```sh
 npm install
